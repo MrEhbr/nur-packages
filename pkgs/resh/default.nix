@@ -9,20 +9,20 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0l3frp919y52d84gz517121cdmbyf49pipgfi7g2lv6wkgdiizl3";
-    aarch64-linux = "035q07nz2nvbhxkvb1qbbjnn27l89n5d1r3hg17s5nkhbgsxzskw";
-    aarch64-darwin = "01bvl5nsvpad91nmgaz5fkn1vg2i6ijqba9h8rhwb9gilkh79jx4";
+    x86_64-linux = "1qw1aj81jp82kx83v42mwhq1yy6c6b8jslmw64s0s1symklj592j";
+    aarch64-linux = "0mh85fr821vpzbsd5rzzshcx0w271j7qx13p3b2czly3g50gcs5h";
+    aarch64-darwin = "1lvnwl2wa4lrjzmwzk4w2ri852lry07r9fqs5w2inbai4djg2hbs";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/MrEhbr/resh/releases/download/v0.2.2/resh_Linux_x86_64.tar.gz";
-    aarch64-linux = "https://github.com/MrEhbr/resh/releases/download/v0.2.2/resh_Linux_arm64.tar.gz";
-    aarch64-darwin = "https://github.com/MrEhbr/resh/releases/download/v0.2.2/resh_Darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/MrEhbr/resh/releases/download/v0.3.0/resh_Linux_x86_64.tar.gz";
+    aarch64-linux = "https://github.com/MrEhbr/resh/releases/download/v0.3.0/resh_Linux_arm64.tar.gz";
+    aarch64-darwin = "https://github.com/MrEhbr/resh/releases/download/v0.3.0/resh_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "resh";
-  version = "0.2.2";
+  version = "0.3.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
