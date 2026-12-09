@@ -11,18 +11,18 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0f2y0a7z3dgzijjh4ylnd65cd1bjjwg5wkd8ph7bnjdgcaidj941";
-    aarch64-linux = "0pzblh3mfrbx4cr1m6jdrmif0shxjkpa9v8k8gdx36vzghicwyiy";
+    x86_64-linux = "1wdl2y8f9k4py0lrif4ghn6hrxv92vsrfkcl99zimi0v3gb55pga";
+    aarch64-linux = "1h8v1pvxm442b258n5i638ahy8jb8479r1gzcqbk5w6acyly931r";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/MrEhbr/yokoku/releases/download/v0.13.0/yokoku_Linux_x86_64.tar.gz";
-    aarch64-linux = "https://github.com/MrEhbr/yokoku/releases/download/v0.13.0/yokoku_Linux_arm64.tar.gz";
+    x86_64-linux = "https://github.com/MrEhbr/yokoku/releases/download/v0.14.0/yokoku_Linux_x86_64.tar.gz";
+    aarch64-linux = "https://github.com/MrEhbr/yokoku/releases/download/v0.14.0/yokoku_Linux_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "yokoku";
-  version = "0.13.0";
+  version = "0.14.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
